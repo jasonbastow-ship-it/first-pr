@@ -11,4 +11,4 @@ This is a simple project to practise using GitHub.
 
 ## About
 
-Created to lern the basics of Git and GitHub.
+Created to learn the basics of Git and GitHub.
